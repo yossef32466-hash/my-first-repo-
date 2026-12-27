@@ -1,2 +1,2 @@
 console.log('Hello')
-const add = (a, b) => a+b;
+const add = (a, b, c) => a+b+c;
